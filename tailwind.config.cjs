@@ -1,1 +1,22 @@
-module.exports = { content: ['./src/*.{jsx,html}'], theme:{extend:{colors:{odoo:{primary:'#714B67',teal:'#017E84',gray:'#8F8F8F',blush:'#F7F4F6',ink:'#2F2430',line:'#E7DFE6'}},boxShadow:{soft:'0 16px 40px rgba(113, 75, 103, 0.10)',panel:'0 12px 30px rgba(47, 36, 48, 0.08)'},borderRadius:{xl2:'1.25rem'}}}};
+// Sistema de diseño: paleta de Odoo (morado y turquesa) sobre neutros con un toque de morado.
+module.exports = {
+  content: ['./src/*.{js,jsx,html}'],
+  theme: {
+    extend: {
+      colors: {
+        primary: '#714B67',
+        teal: '#017E84',
+        ink: '#1F1720',
+        body: '#554A56',
+        muted: '#6F6370',
+        line: '#EBE3E9',
+        tint: '#F6F0F5',
+        panel: '#FBF8FA',
+      },
+      fontFamily: {
+        sans: ['Geist', 'system-ui', '-apple-system', 'Segoe UI', 'sans-serif'],
+        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', 'monospace'],
+      },
+    },
+  },
+};
