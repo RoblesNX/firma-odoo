@@ -4,8 +4,9 @@ Web: https://roblesnx.github.io/firma-odoo/
 
 `index.html` se genera automáticamente. **No lo edites a mano**: los cambios se hacen en `src/`.
 
-- `src/app.jsx`: formulario, plantillas, textos y texto legal.
-- `src/styles.css`: estilos.
+- `src/signature.js`: texto legal, plantillas, validación y HTML de la firma.
+- `src/app.jsx`: interfaz y textos de la web.
+- `src/styles.css` y `tailwind.config.cjs`: sistema de diseño (colores, letra y componentes).
 - `src/index.html`: estructura de la página.
 
 ## Hacer un cambio
@@ -15,4 +16,4 @@ Web: https://roblesnx.github.io/firma-odoo/
 3. `npm run build` para generar `index.html`.
 4. Sube los cambios. GitHub Pages publica la rama `main`.
 
-Las fotos se guardan en Cloudinary. En `src/app.jsx` solo hay datos públicos (cloud name y preset); no añadas nunca el API secret.
+Las fotos se guardan en Cloudinary. En `src/signature.js` solo hay datos públicos (cloud name y preset); no añadas nunca el API secret.
