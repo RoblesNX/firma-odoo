@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin:0; font-family:'Inter',sans-serif; color:#2f2430; background:radial-gradient(circle at top left, rgba(113, 75, 103, 0.10), transparent 30%), radial-gradient(circle at top right, rgba(1, 126, 132, 0.08), transparent 28%), linear-gradient(180deg, #fcfbfc 0%, #f6f2f5 100%); }
+.grid-bg { background-image:linear-gradient(rgba(113, 75, 103, 0.045) 1px, transparent 1px), linear-gradient(90deg, rgba(113, 75, 103, 0.045) 1px, transparent 1px); background-size:26px 26px; background-position:center; }
+.glass { background:rgba(255,255,255,0.78); backdrop-filter:blur(12px); }
+/* Fondo común de las secciones: translúcido, difumina la cuadrícula que hay detrás. */
+.soft-card { border:1px solid rgba(255,255,255,0.7); box-shadow:0 12px 30px rgba(47,36,48,0.08); -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); }
+.signature-preview table,.signature-preview td,.signature-preview p,.signature-preview a,.signature-preview span,.signature-preview img { max-width:none; }
+.signature-preview { overflow:auto; }
+/* Simulación orientativa: invierte los colores y deja la foto como está. */
+.signature-preview.dark-preview { background:#fff; filter:invert(0.88) hue-rotate(180deg); }
+.signature-preview.dark-preview img { filter:hue-rotate(180deg) invert(1); }
+textarea.code-area { font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
